@@ -1,0 +1,3 @@
+com.sonyericsson.startupflagservice
+com.sonymobile.crashlevelsetter
+com.sonymobile.usm

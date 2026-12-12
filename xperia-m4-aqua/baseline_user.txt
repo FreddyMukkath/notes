@@ -1,0 +1,14 @@
+com.amazon.kindle
+com.dropbox.android
+com.ebay.mobile
+com.facebook.katana
+com.s.antivirus
+com.scee.psxandroid
+com.sonyericsson.trackid
+com.sonymobile.androidapp.diagnostics
+com.sonymobile.partyshare
+com.sonymobile.smallbrowser
+com.sony.nfx.app.sfrc
+com.vodafone.android.myweb.launcher
+com.vodafone.smhs
+uk.amazon.mShop.android
