@@ -1,5 +1,7 @@
 # Notes from the workbench
 
+[![checks](https://github.com/FreddyMukkath/notes/actions/workflows/checks.yml/badge.svg)](https://github.com/FreddyMukkath/notes/actions/workflows/checks.yml)
+
 Write-ups of hardware problems I worked through, for anyone who hits the same thing.
 
 | Note | In short |
